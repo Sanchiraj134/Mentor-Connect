@@ -24,10 +24,25 @@ const MentorList = () => {
   const filteredMentors = mentors.filter(
     (mentor) =>
       mentor.name.toLowerCase().includes(search.toLowerCase()) ||
-      mentor.skills?.some((skill) =>
-        skill.toLowerCase().includes(search.toLowerCase())
-      )
+      mentor.skills?.join(", ").toLowerCase().includes(search.toLowerCase())
   );
+
+  const handleBook = async (mentor) => {
+  try {
+    await axios.post("http://localhost:5000/api/book", {
+      mentorId: mentor._id,
+      mentorName: mentor.name,
+      menteeId: "123",
+      time: "5:00 PM",
+      date: "2026-04-25"
+    });
+
+    alert("Session Booked ✅");
+  } catch (err) {
+    console.log(err);
+    alert("Booking failed ❌");
+  }
+};
 
   return (
     <div className="mentor-container">
@@ -46,12 +61,27 @@ const MentorList = () => {
 
       <div className="mentor-grid">
         {filteredMentors.map((mentor) => (
-          <div key={mentor._id} className="mentor-card">
-            <h3>{mentor.name}</h3>
-            <p><strong>Skills:</strong> {mentor.skills?.join(", ")}</p>
-            <p><em>{mentor.bio}</em></p>
-          </div>
-        ))}
+  <div key={mentor._id} className="mentor-card">
+
+    <img
+      src={`/images/${mentor.name.toLowerCase().split(" ")[0]}.jpg`}
+      alt={mentor.name}
+      className="mentor-img"
+    />
+
+    <h3>{mentor.name}</h3>
+    <p>{mentor.skills?.join(", ")}</p>
+
+    {/* 👇 ADD BUTTON HERE */}
+    <button
+      onClick={() => handleBook(mentor)}
+      className="book-btn"
+    >
+      Book Session
+    </button>
+
+  </div>
+))}
       </div>
     </div>
   );

@@ -5,18 +5,18 @@ function Home(){
   return(
     <div className="home-container">
       <div className="left-section">
-        <h3 className="date">Jun 16, 2025</h3>
         <h1 className="title">Mentor Connect</h1>
-        <h2 className="subtitle">Connect with mentors for career guidance and skill development.</h2>
-        <h2 className="subtitle">Meet your own mentor</h2>
-        <p className="price">★★★★★ <strong>FREE</strong></p>
-        <p className="description">
-          kjhwuyjhwefcjwehkjn.
-        </p>
-        <div className="buttons">
-          <button className="counter">- 1 +</button>
-          <button className="Register">Register</button>
-        </div>
+        <h2 className="subtitle">
+  Connect with mentors for career guidance and skill development.
+</h2>
+
+<p className="description">
+  Book one-on-one sessions with experienced mentors and grow your skills faster.
+</p>
+
+<div className="buttons">
+  <button className="Register">Get Started</button>
+</div>
         <h3 className="available">24hr Available</h3>
         <div className="combo-boxes">
           <div className="combo">
@@ -29,15 +29,32 @@ function Home(){
       </div>
       
       <div className="right-section">
-        <div className="mentor-card-stack"></div>
-        <ul className="mentor-list">
-          <li>Jane Cooper</li>
-          <li>Wade Warren</li>
-          <li>Brooklyn Simmons</li>
-          <li>Jenny Wilson</li>
-          <li>Savannah Nguyen</li>
-          <li>Bessie Cooper</li>
-        </ul>
+        <div className="mentor-grid">
+          <div className="mentor-card">
+            <img src="/images/jane.jpg" alt="Jane Cooper" className="mentor-photo" />
+            <p className="mentor-name">Jane Cooper</p>
+          </div>
+          <div className="mentor-card">
+            <img src="/images/wade.jpg" alt="Wade Warren" className="mentor-photo" />
+            <p className="mentor-name">Wade Warren</p>
+          </div>
+          <div className="mentor-card">
+            <img src="/images/brooklyn.jpg" alt="Brooklyn Simmons" className="mentor-photo" />
+            <p className="mentor-name">Brooklyn Simmons</p>
+          </div>
+          <div className="mentor-card">
+            <img src="/images/jenny.jpg" alt="Jenny Wilson" className="mentor-photo" />
+            <p className="mentor-name">Jenny Wilson</p>
+          </div>
+          <div className="mentor-card">
+            <img src="/images/savannah.jpg.jpeg" alt="Savannah Nguyen" className="mentor-photo" />
+            <p className="mentor-name">Savannah Nguyen</p>
+          </div>
+          <div className="mentor-card">
+            <img src="/images/bessi.jpg" alt="Bessie Cooper" className="mentor-photo" />
+            <p className="mentor-name">Bessie Cooper</p>
+          </div>
+        </div>
       </div>
     </div>
   );

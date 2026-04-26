@@ -2,7 +2,7 @@
     display: flex;
     flex-direction: row;
     height: 100vh;
-    font-family: 'Seoge UI', sans-serif;
+    font-family: 'Segoe UI', sans-serif; /* fixed typo from 'Seoge UI' */
 }
 
 .left-section, .right-section {
@@ -10,11 +10,11 @@
     padding: 2rem;
 }
 
-.left-section{
+.left-section {
     background-color: #ffffff;
 }
 
-.right-section{
+.right-section {
     background-color: #539d95;
     display: flex;
     flex-direction: column;
@@ -22,7 +22,7 @@
     align-items: center;
 }
 
-.title{
+.title {
     font-size: 2.5rem;
     font-weight: bold;
 }
@@ -32,23 +32,23 @@
     margin: 0.5rem 0;
 }
 
-.price{
+.price {
     margin: 1rem 0;
     font-size: 1.2rem;
 }
 
-.description{
+.description {
     max-width: 400px;
     margin-bottom: 1rem;
 }
 
-.buttons{
+.buttons {
     display: flex;
     gap: 1rem;
     margin-bottom: 2rem;
 }
 
-.counter, .Register{
+.counter, .Register {
     padding: 0.5rem 1rem;
     background-color: black;
     color: white;
@@ -56,16 +56,16 @@
     cursor: pointer;
 }
 
-.available{
+.available {
     margin-bottom: 0.5rem;
 }
 
-.combo-boxes{
+.combo-boxes {
     display: flex;
     gap: 1rem;
 }
 
-.combo{
+.combo {
     background-color: white;
     padding: 1rem;
     border-radius: 10px;
@@ -74,15 +74,54 @@
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-.mentor-list{
-    list-style: none;
-    padding: 0;
+/* 🔄 Updated Mentor List section */
+
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.mentor-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.mentor-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
     margin-top: 2rem;
     text-align: left;
 }
 
-.mentor-list li {
-  margin: 0.5rem 0;
+.mentor-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 4px 0;
+}
+
+
+.mentor-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+
+.mentor-item p {
+    color: white;
+    font-weight: bold;
+    margin: 0;
+}
+
+.mentor-name {
+  margin-top: 0.5rem;
   font-weight: bold;
-  color: white;
 }
